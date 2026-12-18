@@ -17,8 +17,17 @@ function label(kind: 'first' | 'second'): string {
   }
 }
 
+function isFirst(kind: 'first' | 'second' | 'third'): boolean {
+  switch (kind) {
+    case 'first':
+      return true;
+    default:
+      return false;
+  }
+}
+
 function second(_: string, value: number): number {
   return value;
 }
 
-export { label, schema, second };
+export { isFirst, label, schema, second };
