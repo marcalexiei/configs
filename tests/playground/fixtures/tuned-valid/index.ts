@@ -26,8 +26,10 @@ function isFirst(kind: 'first' | 'second' | 'third'): boolean {
   }
 }
 
+const ALPHA_MASK = 0xff;
+
 function second(_: string, value: number): number {
   return value;
 }
 
-export { isFirst, label, schema, second };
+export { ALPHA_MASK, isFirst, label, schema, second };

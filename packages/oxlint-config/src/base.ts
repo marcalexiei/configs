@@ -871,8 +871,9 @@ const baseConfig: OxlintConfig = {
     // https://oxc.rs/docs/guide/usage/linter/rules/unicorn/no-zero-fractions.html
     'unicorn/no-zero-fractions': 'error',
 
+    // oxfmt writes hex digits in lowercase, and oxlint has no `hexadecimalValue` option to match it
     // https://oxc.rs/docs/guide/usage/linter/rules/unicorn/number-literal-case.html
-    'unicorn/number-literal-case': 'error',
+    'unicorn/number-literal-case': 'off',
 
     // https://oxc.rs/docs/guide/usage/linter/rules/unicorn/numeric-separators-style.html
     'unicorn/numeric-separators-style': 'error',
