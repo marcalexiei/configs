@@ -1,5 +1,14 @@
 # @marcalexiei/oxlint-config
 
+## 1.13.1
+
+### Patch Changes
+
+- [#170](https://github.com/marcalexiei/void-0-configs/pull/170) [`e57c055`](https://github.com/marcalexiei/void-0-configs/commit/e57c055db646d80d697b61ace1f3bc41aae256ab) - fix: turn off `unicorn/number-literal-case` in the `base` config
+  
+  oxfmt writes hex digits in lowercase, which the rule reports, and oxlint has no
+  `hexadecimalValue` option to make the two agree.
+
 ## 1.13.0
 
 ### Minor Changes
