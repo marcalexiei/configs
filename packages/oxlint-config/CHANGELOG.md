@@ -1,5 +1,14 @@
 # @marcalexiei/oxlint-config
 
+## 1.13.2
+
+### Patch Changes
+
+- [#172](https://github.com/marcalexiei/void-0-configs/pull/172) [`14985db`](https://github.com/marcalexiei/void-0-configs/commit/14985db7710bccf56846e09e1a098e3eb1ece429) - fix: allow a variable as the title in `vitest/valid-title`
+  
+  oxlint can't tell the variable is a string without type information, so `it(title, ...)` in a
+  loop was reported.
+
 ## 1.13.1
 
 ### Patch Changes
