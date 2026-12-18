@@ -1,5 +1,18 @@
 # @marcalexiei/oxlint-config
 
+## 1.13.0
+
+### Minor Changes
+
+- [#168](https://github.com/marcalexiei/void-0-configs/pull/168) [`50b17d3`](https://github.com/marcalexiei/void-0-configs/commit/50b17d3a90c0c2e6923d41bf2116b95de812e94f) - feat: align rule options with `@marcalexiei/eslint-config`
+  
+  - `base`: `no-cond-assign` reports every assignment in a condition, `no-unsafe-optional-chaining`
+    reports arithmetic on optional chains, and `valid-typeof` requires string literals
+  - `base`: `import/unambiguous` skips `.d.ts` files, and `import/no-unassigned-import` is off
+  - `typescript`: `switch-exhaustiveness-check` accepts a `default` case for unions, and
+    `unicorn/no-useless-undefined` is off, since it conflicts with `typescript/consistent-return`
+  - `vitest`: `valid-title` is on, allowing functions as `describe` titles
+
 ## 1.12.1
 
 ### Patch Changes
