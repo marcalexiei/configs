@@ -168,7 +168,7 @@ const baseConfig: OxlintConfig = {
     'no-compare-neg-zero': 'error',
 
     // https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-cond-assign.html
-    'no-cond-assign': 'error',
+    'no-cond-assign': ['error', 'always'],
 
     // https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-console.html
     'no-console': 'error',
@@ -462,7 +462,7 @@ const baseConfig: OxlintConfig = {
     'no-unsafe-negation': 'error',
 
     // https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-unsafe-optional-chaining.html
-    'no-unsafe-optional-chaining': 'error',
+    'no-unsafe-optional-chaining': ['error', { disallowArithmeticOperators: true }],
 
     // https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-unused-expressions.html
     'no-unused-expressions': 'error',
@@ -629,7 +629,7 @@ const baseConfig: OxlintConfig = {
     'use-isnan': 'error',
 
     // https://oxc.rs/docs/guide/usage/linter/rules/eslint/valid-typeof.html
-    'valid-typeof': 'error',
+    'valid-typeof': ['error', { requireStringLiterals: true }],
 
     // handled by no-var
     // https://oxc.rs/docs/guide/usage/linter/rules/eslint/vars-on-top.html
@@ -1132,12 +1132,9 @@ const baseConfig: OxlintConfig = {
     // https://oxc.rs/docs/guide/usage/linter/rules/import/no-self-import.html
     'import/no-self-import': 'error',
 
-    // style files can only be imported for their side effects
+    // which side-effect imports are fine depends on the repo
     // https://oxc.rs/docs/guide/usage/linter/rules/import/no-unassigned-import.html
-    'import/no-unassigned-import': [
-      'error',
-      { allow: ['**/*.{css,scss,sass,less,pcss,postcss,styl,stylus}'] },
-    ],
+    'import/no-unassigned-import': 'off',
 
     // https://oxc.rs/docs/guide/usage/linter/rules/import/no-webpack-loader-syntax.html
     'import/no-webpack-loader-syntax': 'error',
@@ -1301,6 +1298,15 @@ const baseConfig: OxlintConfig = {
     // https://oxc.rs/docs/guide/usage/linter/rules/promise/valid-params.html
     'promise/valid-params': 'error',
   },
+  overrides: [
+    {
+      // ambient declaration files have no imports or exports
+      files: ['**/*.d.ts'],
+      rules: {
+        'import/unambiguous': 'off',
+      },
+    },
+  ],
 };
 
 /**

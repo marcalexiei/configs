@@ -277,9 +277,9 @@ const vitestConfig: OxlintConfig = {
     // https://oxc.rs/docs/guide/usage/linter/rules/vitest/valid-expect-in-promise.html
     'vitest/valid-expect-in-promise': 'error',
 
-    // vitest allows to pass Function as parameters to infer the name
+    // describe titles can be functions, used to infer the name
     // https://oxc.rs/docs/guide/usage/linter/rules/vitest/valid-title.html
-    'vitest/valid-title': 'off',
+    'vitest/valid-title': ['error', { ignoreTypeOfDescribeName: true }],
 
     // https://oxc.rs/docs/guide/usage/linter/rules/vitest/warn-todo.html
     'vitest/warn-todo': 'error',

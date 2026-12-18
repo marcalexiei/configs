@@ -47,6 +47,10 @@ const typescriptConfig: OxlintConfig = {
     // https://oxc.rs/docs/guide/usage/linter/rules/unicorn/no-useless-promise-resolve-reject.html
     'unicorn/no-useless-promise-resolve-reject': 'off',
 
+    // conflicts with typescript/consistent-return, which rejects the bare `return` this rule asks for
+    // https://oxc.rs/docs/guide/usage/linter/rules/unicorn/no-useless-undefined.html
+    'unicorn/no-useless-undefined': 'off',
+
     // handled by typescript/prefer-find
     // https://oxc.rs/docs/guide/usage/linter/rules/unicorn/prefer-array-find.html
     'unicorn/prefer-array-find': 'off',
@@ -391,6 +395,7 @@ const typescriptConfig: OxlintConfig = {
       'error',
       {
         allowDefaultCaseForExhaustiveSwitch: true,
+        considerDefaultExhaustiveForUnions: true,
       },
     ],
 
