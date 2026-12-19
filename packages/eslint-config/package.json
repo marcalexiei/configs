@@ -63,7 +63,7 @@
     "@vitest/eslint-plugin": "^1.6.28",
     "eslint": "^10.4.0",
     "eslint-import-resolver-typescript": "^4.0.0",
-    "eslint-plugin-import-x": "^4.20.3",
+    "eslint-plugin-import-x": "^4.19.0",
     "eslint-plugin-react-jsx": "^5.7.1",
     "eslint-plugin-react-x": "^5.7.1",
     "eslint-plugin-unicorn": "^81.0.2",
