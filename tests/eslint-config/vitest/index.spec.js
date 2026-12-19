@@ -2,9 +2,16 @@
 import assert from 'node:assert';
 import { describe, it } from 'node:test';
 
+import vitest from '@marcalexiei/eslint-config/vitest';
 import { ESLint } from 'eslint';
 
 const eslint = new ESLint();
+
+describe('files', () => {
+  it('covers every script extension', () => {
+    assert.deepStrictEqual(vitest.files, ['**/*.{test,spec}.{js,cjs,mjs,ts,cts,mts,jsx,tsx}']);
+  });
+});
 
 describe('generic', () => {
   it('no errors', async () => {

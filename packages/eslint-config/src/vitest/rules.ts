@@ -267,9 +267,10 @@ export const VITEST_RULES: Linter.RulesRecord = {
   // https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/valid-expect-in-promise.md
   'vitest/valid-expect-in-promise': 'error',
 
-  // describe titles can be functions, used to infer the name
+  // describe titles can be functions, used to infer the name;
+  // a variable title can't be typed without type information, so it is allowed
   // https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/valid-title.md
-  'vitest/valid-title': ['error', { ignoreTypeOfDescribeName: true }],
+  'vitest/valid-title': ['error', { allowArguments: true, ignoreTypeOfDescribeName: true }],
 
   // https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/warn-todo.md
   'vitest/warn-todo': 'error',
