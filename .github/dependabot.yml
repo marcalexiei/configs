@@ -32,6 +32,7 @@ updates:
           - '@vitest/eslint-plugin'
           - 'typescript-eslint'
           - '@typescript-eslint/*'
+          - '@eslint-react/*'
       changesets:
         patterns:
           - '@changesets/*'

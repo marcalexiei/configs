@@ -6,11 +6,11 @@
     "test": "node --test ./*.spec.js"
   },
   "dependencies": {
-    "react": "19.3.1"
+    "react": "catalog:dev"
   },
   "devDependencies": {
     "@marcalexiei/eslint-config": "workspace:*",
-    "@types/react": "19.3.4",
+    "@types/react": "catalog:dev",
     "eslint": "catalog:eslint",
     "eslint-import-resolver-typescript": "catalog:eslint",
     "eslint-plugin-import-x": "catalog:eslint",

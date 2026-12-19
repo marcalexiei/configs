@@ -21,20 +21,17 @@ const INTENTIONAL = new Map([
 type Rules = Record<string, unknown>;
 
 // React is left out: the two configs use different plugins, with different rules
-const CONFIGS: Array<{ name: string; eslint: Rules; oxlint: Rules; prefix: string }> = [
-  { name: 'base', eslint: { ...eslintBase.rules }, oxlint: { ...oxlintBase.rules }, prefix: '' },
+const CONFIGS: Array<{ name: string; eslint: Rules; oxlint: Rules }> = [
+  { name: 'base', eslint: { ...eslintBase.rules }, oxlint: { ...oxlintBase.rules } },
   {
     name: 'typescript',
     eslint: { ...eslintTypescript.rules },
     oxlint: { ...oxlintTypescript.rules },
-    // the core rules it turns off differ: ESLint has extension rules that replace them
-    prefix: '@typescript-eslint/',
   },
   {
     name: 'vitest',
     eslint: { ...eslintVitest.rules },
     oxlint: { ...oxlintVitest.rules },
-    prefix: '',
   },
 ];
 
@@ -46,10 +43,10 @@ function toList(setting: unknown): Array<unknown> {
   return Array.isArray(setting) ? setting : [setting];
 }
 
-describe.each(CONFIGS)('$name', ({ name, eslint, oxlint, prefix }) => {
+describe.each(CONFIGS)('$name', ({ name, eslint, oxlint }) => {
   const shared = Object.entries(oxlint)
     .map(([rule, setting]) => ({ rule: toEslintName(rule), setting }))
-    .filter(({ rule }) => rule.startsWith(prefix) && rule in eslint);
+    .filter(({ rule }) => rule in eslint);
 
   const different = shared
     .filter(({ rule, setting }) => !isDeepStrictEqual(toList(setting), toList(eslint[rule])))

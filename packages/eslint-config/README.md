@@ -1,15 +1,12 @@
 # `@marcalexiei/eslint-config`
 
 [![CI][CIBadge]][CIURL]
-[![Code style: prettier][CodeStyleBadge]][CodeStyleURL]
 [![Lint: eslint][lintBadge]][lintURL]
 [![npm version][npmVersionBadge]][npmVersionURL]
 [![issues][issuesBadge]][issuesURL]
 
 [CIBadge]: https://img.shields.io/github/actions/workflow/status/marcalexiei/configs/ci.yml?style=for-the-badge&logo=github&event=push&label=CI
-[CIURL]: https://github.com/marcalexiei/configs/actions/workflows/ci.yml/badge.svg
-[CodeStyleBadge]: https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=for-the-badge&logo=prettier
-[CodeStyleURL]: https://prettier.io
+[CIURL]: https://github.com/marcalexiei/configs/actions/workflows/ci.yml
 [npmVersionBadge]: https://img.shields.io/npm/v/@marcalexiei/eslint-config.svg?style=for-the-badge&logo=npm
 [lintBadge]: https://img.shields.io/badge/lint-eslint-3A33D1?logo=eslint&style=for-the-badge
 [lintURL]: https://eslint.org
@@ -79,9 +76,10 @@ npm i --save-dev eslint @marcalexiei/eslint-config typescript typescript-eslint 
 **Configuration:**
 
 ```js
+// eslint.config.js
+
 import base from '@marcalexiei/eslint-config/base';
 import typescript from '@marcalexiei/eslint-config/typescript';
-// eslint.config.js
 import { defineConfig } from 'eslint/config';
 
 export default defineConfig(base, typescript, {
@@ -112,10 +110,11 @@ npm i --save-dev eslint @marcalexiei/eslint-config typescript typescript-eslint 
 **Configuration:**
 
 ```js
+// eslint.config.js
+
 import base from '@marcalexiei/eslint-config/base';
 import react from '@marcalexiei/eslint-config/react';
 import typescript from '@marcalexiei/eslint-config/typescript';
-// eslint.config.js
 import { defineConfig } from 'eslint/config';
 
 export default defineConfig(base, typescript, react, {
@@ -141,10 +140,11 @@ npm i --save-dev eslint @marcalexiei/eslint-config typescript typescript-eslint 
 **Configuration:**
 
 ```js
+// eslint.config.js
+
 import base from '@marcalexiei/eslint-config/base';
 import typescript from '@marcalexiei/eslint-config/typescript';
 import vitest from '@marcalexiei/eslint-config/vitest';
-// eslint.config.js
 import { defineConfig } from 'eslint/config';
 
 export default defineConfig(
@@ -177,8 +177,9 @@ export default defineConfig(
 get in the way, like generated code or scripts.
 
 ```js
-import { baseConfig, disableMaxStatementsConfig } from '@marcalexiei/eslint-config/base';
 // eslint.config.js
+
+import { baseConfig, disableMaxStatementsConfig } from '@marcalexiei/eslint-config/base';
 import { defineConfig } from 'eslint/config';
 
 export default defineConfig(baseConfig, {

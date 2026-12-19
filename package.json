@@ -10,7 +10,6 @@
     "lint:changesets": "changesets-changelog-github-conventional check",
     "typecheck": "pnpm -r run typecheck",
     "test": "pnpm -r run test",
-    "release": "pnpm run build && changeset publish",
     "release:version": "changeset version && changesets-changelog-github-conventional format",
     "validate": "pnpm run build && pnpm run test && pnpm run \"/^(format:check|lint|typecheck)$/\""
   },

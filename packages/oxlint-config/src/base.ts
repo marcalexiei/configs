@@ -1058,7 +1058,8 @@ const baseConfig: OxlintConfig = {
     'import/export': 'error',
 
     // https://oxc.rs/docs/guide/usage/linter/rules/import/exports-last.html
-    'import/exports-last': 'error',
+    // forces exports away from the code they belong to
+    'import/exports-last': 'off',
 
     // https://oxc.rs/docs/guide/usage/linter/rules/import/first.html
     'import/first': 'error',
