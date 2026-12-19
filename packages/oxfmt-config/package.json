@@ -8,12 +8,12 @@
     "oxc",
     "oxfmt"
   ],
-  "homepage": "https://github.com/marcalexiei/void-0-configs/tree/main/packages/oxfmt-config#readme",
+  "homepage": "https://github.com/marcalexiei/configs/tree/main/packages/oxfmt-config#readme",
   "license": "MIT",
   "author": "Marco Pasqualetti @marcalexiei",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/marcalexiei/void-0-configs.git",
+    "url": "git+https://github.com/marcalexiei/configs.git",
     "directory": "packages/oxfmt-config"
   },
   "files": [

@@ -1,18 +1,18 @@
-# `@marcalexiei/void-0-configs`
+# `@marcalexiei/configs`
 
 [![CI Status][CIBadge]][CIURL]
 [![Format: oxfmt][formatBadge]][formatURL]
 [![Lint: oxlint][lintBadge]][lintURL]
 [![Open issue tracker][issuesBadge]][issuesURL]
 
-[CIBadge]: https://img.shields.io/github/actions/workflow/status/marcalexiei/void-0-configs/ci.yml?style=for-the-badge&logo=github&event=push&label=CI
-[CIURL]: https://github.com/marcalexiei/void-0-configs/actions/workflows/ci.yml
+[CIBadge]: https://img.shields.io/github/actions/workflow/status/marcalexiei/configs/ci.yml?style=for-the-badge&logo=github&event=push&label=CI
+[CIURL]: https://github.com/marcalexiei/configs/actions/workflows/ci.yml
 [formatBadge]: https://img.shields.io/badge/format-oxfmt-2C2C2C?style=for-the-badge
 [formatURL]: https://oxc.rs/docs/guide/usage/formatter.html
 [lintBadge]: https://img.shields.io/badge/lint-oxlint-2C2C2C?style=for-the-badge
 [lintURL]: https://oxc.rs/docs/guide/usage/linter.html
-[issuesBadge]: https://img.shields.io/github/issues/marcalexiei/void-0-configs.svg?style=for-the-badge
-[issuesURL]: https://github.com/marcalexiei/void-0-configs/issues
+[issuesBadge]: https://img.shields.io/github/issues/marcalexiei/configs.svg?style=for-the-badge
+[issuesURL]: https://github.com/marcalexiei/configs/issues
 
 Repository to host all `void 0` tools configs.
 

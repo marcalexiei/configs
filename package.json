@@ -1,5 +1,5 @@
 {
-  "name": "void-0-configs",
+  "name": "configs",
   "private": true,
   "type": "module",
   "scripts": {
@@ -7,15 +7,17 @@
     "format": "oxfmt",
     "format:check": "oxfmt --check",
     "lint": "oxlint --deny-warnings --disable-nested-config && pnpm -r run lint",
+    "lint:changesets": "changesets-changelog-github-conventional check",
     "typecheck": "pnpm -r run typecheck",
     "test": "pnpm -r run test",
     "release": "pnpm run build && changeset publish",
+    "release:version": "changeset version && changesets-changelog-github-conventional format",
     "validate": "pnpm run build && pnpm run test --run && pnpm run format:check && pnpm run lint && pnpm run typecheck"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "1.0.1",
-    "@changesets/cli": "3.0.3",
+    "@changesets/cli": "3.2.0",
     "@types/node": "catalog:dev",
+    "changesets-changelog-github-conventional": "0.2.0",
     "oxfmt": "catalog:dev",
     "oxlint": "catalog:dev",
     "oxlint-tsgolint": "catalog:dev",
