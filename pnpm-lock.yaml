@@ -190,6 +190,9 @@ catalogs:
     '@types/node':
       specifier: 26.6.12
       version: 26.6.12
+    '@types/react':
+      specifier: 19.3.4
+      version: 19.3.4
     oxfmt:
       specifier: 0.72.0
       version: 0.72.0
@@ -199,6 +202,9 @@ catalogs:
     oxlint-tsgolint:
       specifier: 7.0.2009
       version: 7.0.2009
+    react:
+      specifier: 19.3.1
+      version: 19.3.1
     vitest:
       specifier: 5.1.2
       version: 5.1.2
@@ -269,7 +275,7 @@ importers:
         specifier: ^5.30.9
         version: 5.30.9(eslint@10.17.0)(typescript@6.0.3)
       '@typescript-eslint/utils':
-        specifier: ^8.76.0
+        specifier: ^8.75.0
         version: 8.76.0(eslint@10.17.0)(typescript@6.0.3)
     devDependencies:
       '@types/node':
@@ -393,14 +399,14 @@ importers:
   tests/eslint-config/react:
     dependencies:
       react:
-        specifier: 19.3.1
+        specifier: catalog:dev
         version: 19.3.1
     devDependencies:
       '@marcalexiei/eslint-config':
         specifier: workspace:*
         version: link:../../../packages/eslint-config
       '@types/react':
-        specifier: 19.3.4
+        specifier: catalog:dev
         version: 19.3.4
       eslint:
         specifier: catalog:eslint
@@ -487,8 +493,8 @@ importers:
         specifier: catalog:dev
         version: 26.6.12
       '@types/react':
-        specifier: 19.3.0
-        version: 19.3.0
+        specifier: catalog:dev
+        version: 19.3.4
       oxlint:
         specifier: catalog:dev
         version: 1.96.0(oxlint-tsgolint@7.0.2009)
@@ -496,8 +502,8 @@ importers:
         specifier: catalog:dev
         version: 7.0.2009
       react:
-        specifier: 19.3.0
-        version: 19.3.0
+        specifier: catalog:dev
+        version: 19.3.1
       zod:
         specifier: 4.6.5
         version: 4.6.5
@@ -1300,9 +1306,6 @@ packages:
 
   '@types/node@26.6.12':
     resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
-
-  '@types/react@19.3.0':
-    resolution: {integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==}
 
   '@types/react@19.3.4':
     resolution: {integrity: sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==}
@@ -2273,10 +2276,6 @@ packages:
     resolution: {integrity: sha512-Y3NoRtprEEZQD8RfxMCfS0ZTqc4e+i18OrXEXAvpM6TfC/3y+0L5rNbZiSnbBBEkDfFzbpd8o+cE8q3/anjMGA==}
     engines: {node: '>=22'}
 
-  react@19.3.0:
-    resolution: {integrity: sha512-E8LUcbtBWt20bbl2YoHfx4ZDBdxVTfOKtCZn9cDSJ4l6/nuoApcpIBcj47t2wZoVX8g2ZHuMHbiShgCR1T5Sog==}
-    engines: {node: '>=0.10.0'}
-
   react@19.3.1:
     resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==}
     engines: {node: '>=0.10.0'}
@@ -3188,10 +3187,6 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  '@types/react@19.3.0':
-    dependencies:
-      csstype: 3.2.4
-
   '@types/react@19.3.4':
     dependencies:
       csstype: 3.2.4
@@ -4043,8 +4038,6 @@ snapshots:
       hookified: 2.2.0
 
   quote-js-string@0.1.0: {}
-
-  react@19.3.0: {}
 
   react@19.3.1: {}
 

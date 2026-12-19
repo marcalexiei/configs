@@ -44,7 +44,7 @@
   },
   "dependencies": {
     "@eslint-react/kit": "^5.30.9",
-    "@typescript-eslint/utils": "^8.76.0"
+    "@typescript-eslint/utils": "^8.75.0"
   },
   "devDependencies": {
     "@types/node": "catalog:dev",

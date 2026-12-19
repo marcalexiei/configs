@@ -195,9 +195,9 @@ export const RULES_PLUGIN_IMPORT: Linter.RulesRecord = {
   // https://github.com/un-ts/eslint-plugin-import-x/blob/master/docs/rules/no-anonymous-default-export.md
   'import-x/no-anonymous-default-export': 'error',
 
-  // This rule enforces that all exports are declared at the bottom of the file.
   // https://github.com/un-ts/eslint-plugin-import-x/blob/master/docs/rules/exports-last.md
-  'import-x/exports-last': 'error',
+  // forces exports away from the code they belong to
+  'import-x/exports-last': 'off',
 
   // Reports when named exports are not grouped together in a single export declaration
   // or when multiple assignments to CommonJS module.exports or exports object are present

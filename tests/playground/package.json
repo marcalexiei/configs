@@ -10,10 +10,10 @@
   "devDependencies": {
     "@marcalexiei/oxlint-config": "workspace:*",
     "@types/node": "catalog:dev",
-    "@types/react": "19.3.0",
+    "@types/react": "catalog:dev",
     "oxlint": "catalog:dev",
     "oxlint-tsgolint": "catalog:dev",
-    "react": "19.3.0",
+    "react": "catalog:dev",
     "zod": "4.6.5"
   }
 }
