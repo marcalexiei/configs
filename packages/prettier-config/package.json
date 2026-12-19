@@ -1,0 +1,48 @@
+{
+  "name": "@marcalexiei/prettier-config",
+  "version": "2.0.0",
+  "description": "Custom prettier config",
+  "keywords": [
+    "format",
+    "prettier",
+    "prettier-config"
+  ],
+  "homepage": "https://github.com/marcalexiei/configs/tree/main/packages/prettier-config#readme",
+  "license": "MIT",
+  "author": "Marco Pasqualetti @marcalexiei",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcalexiei/configs.git",
+    "directory": "packages/prettier-config"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    "types": "./dist/index.d.ts",
+    "require": "./dist/index.cjs",
+    "default": "./dist/index.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "rolldown -c",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test ./*.spec.js"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:dev",
+    "prettier": "3.10.3",
+    "rolldown": "1.0.0",
+    "rolldown-plugin-dts": "0.25.0",
+    "typescript": "catalog:eslint"
+  },
+  "peerDependencies": {
+    "prettier": "^2.8.0 || ^3.0.0"
+  },
+  "engines": {
+    "node": ">= 20"
+  }
+}

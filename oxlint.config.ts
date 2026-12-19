@@ -17,17 +17,36 @@ export default defineConfig<OxlintConfig>({
     typeCheck: true,
   },
   // the playground lints itself with its own config
-  ignorePatterns: ['tests/playground/**', 'packages/oxfmt-config/tests/fixtures/**'],
+  ignorePatterns: [
+    'tests/playground/**',
+    'tests/eslint-config/*/fixtures/**',
+    'packages/oxfmt-config/tests/fixtures/**',
+    'packages/prettier-config/tests/**',
+  ],
   overrides: [
     {
       // one rule per entry, so the config files are long by design
-      files: ['packages/oxlint-config/src/**'],
+      files: ['packages/{eslint,oxlint}-config/src/**'],
       ...disableMaxStatementsConfig,
     },
     {
       // CLI scripts report through the console
-      files: ['packages/oxlint-config/scripts/**'],
+      files: ['packages/{eslint,oxlint}-config/scripts/**'],
       rules: { 'no-console': 'off' },
+    },
+    {
+      // node:test runs the promises its functions return
+      files: ['**/*.spec.js'],
+      rules: {
+        'typescript/no-floating-promises': [
+          'error',
+          {
+            allowForKnownSafeCalls: [
+              { from: 'package', package: 'node:test', name: ['describe', 'it'] },
+            ],
+          },
+        ],
+      },
     },
     {
       files: ['**/*.{spec,test}.{ts,tsx}'],

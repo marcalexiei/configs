@@ -1,0 +1,10 @@
+{
+  // the specs and the ESLint configs: each fixture project has its own file
+  "extends": "../../tsconfig.json",
+  "include": ["*/*.js"],
+  "compilerOptions": {
+    "allowJs": true,
+    "noUncheckedIndexedAccess": false,
+    "types": ["node"]
+  }
+}

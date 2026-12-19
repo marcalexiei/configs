@@ -17,14 +17,25 @@ updates:
       # kept on the major of the Node version in .nvmrc
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']
+      # typescript-eslint does not support TypeScript 7 yet
+      - dependency-name: 'typescript'
+        update-types: ['version-update:semver-major']
     groups:
       oxlint:
         patterns:
           - 'oxlint'
           - 'oxlint-*'
+      eslint:
+        patterns:
+          - 'eslint'
+          - 'eslint-*'
+          - '@vitest/eslint-plugin'
+          - 'typescript-eslint'
+          - '@typescript-eslint/*'
       changesets:
         patterns:
           - '@changesets/*'
+          - 'changesets-*'
     cooldown:
       default-days: 7
       # the configs track each oxlint release, as in pnpm-workspace.yaml

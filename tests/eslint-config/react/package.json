@@ -1,0 +1,23 @@
+{
+  "name": "eslint-config-react",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test ./*.spec.js"
+  },
+  "dependencies": {
+    "react": "19.3.1"
+  },
+  "devDependencies": {
+    "@marcalexiei/eslint-config": "workspace:*",
+    "@types/react": "19.3.4",
+    "eslint": "catalog:eslint",
+    "eslint-import-resolver-typescript": "catalog:eslint",
+    "eslint-plugin-import-x": "catalog:eslint",
+    "eslint-plugin-react-jsx": "catalog:eslint",
+    "eslint-plugin-react-x": "catalog:eslint",
+    "eslint-plugin-unicorn": "catalog:eslint",
+    "typescript": "catalog:eslint",
+    "typescript-eslint": "catalog:eslint"
+  }
+}
