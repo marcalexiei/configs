@@ -14,6 +14,6 @@
     "oxlint": "catalog:dev",
     "oxlint-tsgolint": "catalog:dev",
     "react": "catalog:dev",
-    "zod": "4.6.5"
+    "zod": "4.6.7"
   }
 }
