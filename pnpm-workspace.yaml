@@ -5,7 +5,7 @@ packages:
 catalogs:
   dev:
     '@types/node': '26.6.12'
-    'oxfmt': '0.72.0'
+    'oxfmt': '0.82.0'
     'oxlint': '1.96.0'
     'oxlint-tsgolint': '7.0.2009'
     'vitest': '5.1.2'
