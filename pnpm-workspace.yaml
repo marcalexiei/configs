@@ -4,10 +4,23 @@ packages:
 
 catalogs:
   dev:
-    '@types/node': '26.6.6'
+    '@types/node': '26.6.12'
     'oxfmt': '0.72.0'
     'oxlint': '1.96.0'
     'oxlint-tsgolint': '7.0.2009'
+    'vitest': '5.1.2'
+  # typescript-eslint does not support TypeScript 7 yet, so these packages stay on 6
+  eslint:
+    '@typescript-eslint/eslint-plugin': '8.76.0'
+    '@vitest/eslint-plugin': '1.6.28'
+    'eslint': '10.17.0'
+    'eslint-import-resolver-typescript': '4.4.6'
+    'eslint-plugin-import-x': '4.20.2'
+    'eslint-plugin-react-jsx': '5.30.9'
+    'eslint-plugin-react-x': '5.30.9'
+    'eslint-plugin-unicorn': '81.0.2'
+    'typescript': '6.0.3'
+    'typescript-eslint': '8.76.0'
   peer:
     'oxfmt': '>=0.65.0 <1'
     'oxlint': '>=1.96.0 <2'
@@ -28,6 +41,9 @@ trustPolicy: no-downgrade
 # Fail on unmet peers and on a Node version outside `engines`, instead of warning
 strictPeerDependencies: true
 engineStrict: true
+
+allowBuilds:
+  unrs-resolver: true
 
 autoDedupe: true
 

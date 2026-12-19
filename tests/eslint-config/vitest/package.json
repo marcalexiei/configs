@@ -1,0 +1,18 @@
+{
+  "name": "eslint-config-vitest",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test ./*.spec.js"
+  },
+  "devDependencies": {
+    "@marcalexiei/eslint-config": "workspace:*",
+    "eslint": "catalog:eslint",
+    "eslint-import-resolver-typescript": "catalog:eslint",
+    "eslint-plugin-import-x": "catalog:eslint",
+    "eslint-plugin-unicorn": "catalog:eslint",
+    "typescript": "catalog:eslint",
+    "typescript-eslint": "catalog:eslint",
+    "vitest": "catalog:dev"
+  }
+}

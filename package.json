@@ -12,7 +12,7 @@
     "test": "pnpm -r run test",
     "release": "pnpm run build && changeset publish",
     "release:version": "changeset version && changesets-changelog-github-conventional format",
-    "validate": "pnpm run build && pnpm run test --run && pnpm run format:check && pnpm run lint && pnpm run typecheck"
+    "validate": "pnpm run build && pnpm run test && pnpm run \"/^(format:check|lint|typecheck)$/\""
   },
   "devDependencies": {
     "@changesets/cli": "3.2.0",
@@ -22,10 +22,10 @@
     "oxlint": "catalog:dev",
     "oxlint-tsgolint": "catalog:dev",
     "typescript": "7.0.2",
-    "vitest": "5.0.3"
+    "vitest": "catalog:dev"
   },
   "engines": {
-    "node": ">=24"
+    "node": "^22.18 || >=24"
   },
-  "packageManager": "pnpm@12.23.0+sha512.02da94ffaf133f46074322afe552f90d40b5f71ae259aefbccdacc5085b1d617e98d65e0131f5748b9b67445978ee5055d7d59a473f1eef0d504854fefcd5975"
+  "packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871"
 }

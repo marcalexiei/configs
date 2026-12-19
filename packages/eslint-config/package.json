@@ -1,0 +1,86 @@
+{
+  "name": "@marcalexiei/eslint-config",
+  "version": "9.0.1",
+  "description": "A custom ESLint config",
+  "keywords": [
+    "config",
+    "eslint"
+  ],
+  "homepage": "https://github.com/marcalexiei/configs/tree/main/packages/eslint-config#readme",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcalexiei/configs.git",
+    "directory": "packages/eslint-config"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    "./base": {
+      "types": "./dist/base/index.d.ts",
+      "default": "./dist/base/index.js"
+    },
+    "./react": {
+      "types": "./dist/react/index.d.ts",
+      "default": "./dist/react/index.js"
+    },
+    "./typescript": {
+      "types": "./dist/typescript/index.d.ts",
+      "default": "./dist/typescript/index.js"
+    },
+    "./vitest": {
+      "types": "./dist/vitest/index.d.ts",
+      "default": "./dist/vitest/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@eslint-react/kit": "^5.30.9",
+    "@typescript-eslint/utils": "^8.76.0"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:dev",
+    "@typescript-eslint/eslint-plugin": "catalog:eslint",
+    "@vitest/eslint-plugin": "catalog:eslint",
+    "eslint": "catalog:eslint",
+    "eslint-import-resolver-typescript": "catalog:eslint",
+    "eslint-plugin-import-x": "catalog:eslint",
+    "eslint-plugin-react-jsx": "catalog:eslint",
+    "eslint-plugin-react-x": "catalog:eslint",
+    "eslint-plugin-unicorn": "catalog:eslint",
+    "typescript": "catalog:eslint",
+    "typescript-eslint": "catalog:eslint"
+  },
+  "peerDependencies": {
+    "@vitest/eslint-plugin": "^1.6.28",
+    "eslint": "^10.4.0",
+    "eslint-import-resolver-typescript": "^4.0.0",
+    "eslint-plugin-import-x": "^4.19.0",
+    "eslint-plugin-react-jsx": "^5.7.1",
+    "eslint-plugin-react-x": "^5.7.1",
+    "eslint-plugin-unicorn": "^81.0.2",
+    "typescript-eslint": "^8.76.0"
+  },
+  "peerDependenciesMeta": {
+    "@vitest/eslint-plugin": {
+      "optional": true
+    },
+    "eslint-plugin-react-x": {
+      "optional": true
+    },
+    "eslint-plugin-react-jsx": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": "^22.13 || >=24"
+  }
+}

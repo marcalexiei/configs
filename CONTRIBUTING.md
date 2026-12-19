@@ -6,7 +6,7 @@
 
 ## Tests
 
-The oxlint tests run against the built packages, so build first:
+The ESLint and oxlint tests run against the built packages, so build first:
 
 ```shell
 pnpm run build && pnpm run test

@@ -1,0 +1,7 @@
+{
+  "extends": "../../../packages/eslint-config/tsconfig.base.json",
+  "compilerOptions": {
+    "moduleResolution": "node",
+    "jsx": "react-jsx"
+  }
+}
