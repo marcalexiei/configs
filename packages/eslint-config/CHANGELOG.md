@@ -1,5 +1,38 @@
 # @marcalexiei/eslint-config
 
+## 9.1.0
+
+### ✨ Features
+
+- **base:** Add `disableMaxStatementsConfig` ([#175](https://github.com/marcalexiei/configs/pull/175) by [@marcalexiei](https://github.com/marcalexiei))
+
+  It turns off `max-lines`, `max-lines-per-function` and `max-statements`, like the export of the same name in `@marcalexiei/oxlint-config`.
+
+### 🐛 Fixes
+
+- **vitest:** Allow a variable as the title in `valid-title` ([#176](https://github.com/marcalexiei/configs/pull/176) by [@marcalexiei](https://github.com/marcalexiei))
+
+  Without type information the rule can't tell the variable is a string, so `it(title, ...)` in a loop was reported. `@marcalexiei/oxlint-config` already allows it.
+
+- **import:** Turn off `exports-last` ([#179](https://github.com/marcalexiei/configs/pull/179) by [@marcalexiei](https://github.com/marcalexiei))
+
+  Most projects already turned it off: it moves exports away from the code they belong to.
+
+- **import:** Accept `eslint-plugin-import-x` from 4.19.0 ([#175](https://github.com/marcalexiei/configs/pull/175) by [@marcalexiei](https://github.com/marcalexiei))
+
+- Cover `.jsx` files in the vitest config and in the import settings ([#176](https://github.com/marcalexiei/configs/pull/176) by [@marcalexiei](https://github.com/marcalexiei))
+
+- Match the peer ranges to the versions that work ([#178](https://github.com/marcalexiei/configs/pull/178) by [@marcalexiei](https://github.com/marcalexiei))
+
+  - `@vitest/eslint-plugin` from 1.6.4, instead of 1.6.28
+  - `eslint-plugin-unicorn` from 78.0.0, instead of 81.0.2
+  - `typescript-eslint` from 8.73.0, instead of 8.76.0
+  - `eslint-import-resolver-typescript` from 4.2.1, instead of 4.0.0: older versions miss import errors
+
+### 🧹 Chores
+
+- Move the package to https://github.com/marcalexiei/configs ([#175](https://github.com/marcalexiei/configs/pull/175) by [@marcalexiei](https://github.com/marcalexiei))
+
 ## 9.0.1
 
 ### Patch Changes
