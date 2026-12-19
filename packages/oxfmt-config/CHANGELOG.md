@@ -1,5 +1,11 @@
 # @marcalexiei/oxfmt-config
 
+## 2.0.2
+
+### 🧹 Chores
+
+- Move the package to https://github.com/marcalexiei/configs ([#175](https://github.com/marcalexiei/configs/pull/175) by [@marcalexiei](https://github.com/marcalexiei))
+
 ## 2.0.1
 
 ### Patch Changes

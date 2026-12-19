@@ -1,5 +1,17 @@
 # @marcalexiei/oxlint-config
 
+## 1.13.3
+
+### 🐛 Fixes
+
+- **import:** Turn off `exports-last` ([#179](https://github.com/marcalexiei/configs/pull/179) by [@marcalexiei](https://github.com/marcalexiei))
+
+  Most projects already turned it off: it moves exports away from the code they belong to.
+
+### 🧹 Chores
+
+- Move the package to https://github.com/marcalexiei/configs ([#175](https://github.com/marcalexiei/configs/pull/175) by [@marcalexiei](https://github.com/marcalexiei))
+
 ## 1.13.2
 
 ### Patch Changes
