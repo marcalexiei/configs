@@ -6,8 +6,8 @@ catalogs:
   dev:
     '@types/node': '26.6.12'
     'oxfmt': '0.72.0'
-    'oxlint': '1.96.0'
-    'oxlint-tsgolint': '7.0.2009'
+    'oxlint': '1.98.0'
+    'oxlint-tsgolint': '7.1.2000'
     'vitest': '5.1.2'
   # typescript-eslint does not support TypeScript 7 yet, so these packages stay on 6
   eslint:
