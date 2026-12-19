@@ -22,7 +22,7 @@ function getJSExtensions(options: Options): Array<Extension> {
 }
 
 function getJSXExtensions(): Array<Extension> {
-  const list: Array<`.${string}`> = ['.tsx'];
+  const list: Array<`.${string}`> = ['.jsx'];
   return list;
 }
 

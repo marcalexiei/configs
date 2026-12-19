@@ -223,7 +223,7 @@ export const RULES_PLUGIN_IMPORT: Linter.RulesRecord = {
 
   // Forbid cyclical dependencies between modules
   // https://github.com/un-ts/eslint-plugin-import-x/blob/d81f48a2506182738409805f5272eff4d77c9348/docs/rules/no-cycle.md
-  'import-x/no-cycle': ['error', { maxDepth: '∞' }],
+  'import-x/no-cycle': 'error',
 
   // Ensures that there are no useless path segments
   // https://github.com/un-ts/eslint-plugin-import-x/blob/ebafcbf59ec9f653b2ac2a0156ca3bcba0a7cf57/docs/rules/no-useless-path-segments.md

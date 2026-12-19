@@ -345,6 +345,27 @@ importers:
         specifier: catalog:eslint
         version: 6.0.3
 
+  tests/alignment:
+    devDependencies:
+      '@marcalexiei/eslint-config':
+        specifier: workspace:*
+        version: link:../../packages/eslint-config
+      '@marcalexiei/oxfmt-config':
+        specifier: workspace:*
+        version: link:../../packages/oxfmt-config
+      '@marcalexiei/oxlint-config':
+        specifier: workspace:*
+        version: link:../../packages/oxlint-config
+      '@marcalexiei/prettier-config':
+        specifier: workspace:*
+        version: link:../../packages/prettier-config
+      '@types/node':
+        specifier: catalog:dev
+        version: 26.6.12
+      vitest:
+        specifier: catalog:dev
+        version: 5.1.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1))
+
   tests/eslint-config/base:
     devDependencies:
       '@marcalexiei/eslint-config':

@@ -256,7 +256,7 @@ export const RULES_CORE_SUGGESTION: Linter.RulesRecord = {
   'logical-assignment-operators': 'error',
 
   // https://eslint.org/docs/rules/max-classes-per-file
-  'max-classes-per-file': ['error', 1],
+  'max-classes-per-file': 'error',
 
   // https://eslint.org/docs/latest/rules/max-depth
   'max-depth': ['error', { max: 4 }],
@@ -346,7 +346,7 @@ export const RULES_CORE_SUGGESTION: Linter.RulesRecord = {
   'no-extra-label': 'error',
 
   // https://eslint.org/docs/rules/no-global-assign
-  'no-global-assign': ['error', { exceptions: [] }],
+  'no-global-assign': 'error',
 
   // https://eslint.org/docs/rules/no-implicit-coercion
   'no-implicit-coercion': ['error', { allow: ['!!'] }],
@@ -419,7 +419,7 @@ export const RULES_CORE_SUGGESTION: Linter.RulesRecord = {
   'no-octal-escape': 'error',
 
   // rule: https://eslint.org/docs/rules/no-param-reassign.html
-  'no-param-reassign': ['error', { props: false }],
+  'no-param-reassign': 'error',
 
   // https://eslint.org/docs/latest/rules/no-plusplus
   'no-plusplus': 'error',
@@ -568,7 +568,7 @@ export const RULES_CORE_SUGGESTION: Linter.RulesRecord = {
   'one-var': ['error', 'never'],
 
   // https://eslint.org/docs/latest/rules/operator-assignment
-  'operator-assignment': ['error', 'always'],
+  'operator-assignment': 'error',
 
   // https://eslint.org/docs/rules/prefer-arrow-callback
   'prefer-arrow-callback': ['error', { allowNamedFunctions: false, allowUnboundThis: true }],
