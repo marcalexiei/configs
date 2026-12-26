@@ -1,5 +1,13 @@
 # @marcalexiei/eslint-config
 
+## 9.2.0
+
+### ✨ Features
+
+- **vitest:** Turn `prefer-describe-function-title` back on ([#187](https://github.com/marcalexiei/configs/pull/187) by [@marcalexiei](https://github.com/marcalexiei))
+
+  `@vitest/eslint-plugin` 1.6.29 fixes its autofix of calls that are not `describe`, so the peer range now starts there.
+
 ## 9.1.0
 
 ### ✨ Features
