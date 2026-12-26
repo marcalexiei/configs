@@ -14,8 +14,6 @@ const INTENTIONAL = new Map([
   ['unicorn/no-useless-undefined', 'base'],
   // oxlint has no `hexadecimalValue` option to match the formatter
   ['unicorn/number-literal-case', 'base'],
-  // https://github.com/vitest-dev/eslint-plugin-vitest/issues/1008
-  ['vitest/prefer-describe-function-title', 'vitest'],
 ]);
 
 type Rules = Record<string, unknown>;

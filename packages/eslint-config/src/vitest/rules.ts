@@ -151,9 +151,8 @@ export const VITEST_RULES: Linter.RulesRecord = {
   // https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-comparison-matcher.md
   'vitest/prefer-comparison-matcher': 'error',
 
-  // re-enable once https://github.com/vitest-dev/eslint-plugin-vitest/issues/1008 is fixed
   // https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-describe-function-title.md
-  'vitest/prefer-describe-function-title': 'off',
+  'vitest/prefer-describe-function-title': 'error',
 
   // https://github.com/vitest-dev/eslint-plugin-vitest/blob/main/docs/rules/prefer-each.md
   'vitest/prefer-each': 'error',
