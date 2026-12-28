@@ -30,8 +30,13 @@ export default defineConfig<OxlintConfig>({
       ...disableMaxStatementsConfig,
     },
     {
+      // one property per line, so the list is long by design
+      files: ['packages/stylelint-config/src/_property-groups.ts'],
+      rules: { 'max-lines': 'off' },
+    },
+    {
       // CLI scripts report through the console
-      files: ['packages/{eslint,oxlint}-config/scripts/**'],
+      files: ['packages/{eslint,oxlint,stylelint}-config/scripts/**'],
       rules: { 'no-console': 'off' },
     },
     {

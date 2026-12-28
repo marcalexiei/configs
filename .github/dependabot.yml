@@ -33,6 +33,10 @@ updates:
           - 'typescript-eslint'
           - '@typescript-eslint/*'
           - '@eslint-react/*'
+      stylelint:
+        patterns:
+          - 'stylelint'
+          - 'stylelint-*'
       changesets:
         patterns:
           - '@changesets/*'

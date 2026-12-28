@@ -1,0 +1,50 @@
+{
+  "name": "@marcalexiei/stylelint-config",
+  "version": "0.0.0",
+  "description": "Custom Stylelint config",
+  "keywords": [
+    "scss",
+    "stylelint",
+    "stylelint-config"
+  ],
+  "homepage": "https://github.com/marcalexiei/configs/tree/main/packages/stylelint-config#readme",
+  "license": "MIT",
+  "author": "Marco Pasqualetti @marcalexiei",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcalexiei/configs.git",
+    "directory": "packages/stylelint-config"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./dist/base.js",
+    "./scss": "./dist/scss.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "rules:check": "node ./scripts/check-config.ts"
+  },
+  "dependencies": {
+    "postcss-scss": "^4.0.9",
+    "stylelint-order": "^9.0.0",
+    "stylelint-scss": "^7.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:dev",
+    "stylelint": "catalog:dev"
+  },
+  "peerDependencies": {
+    "stylelint": "catalog:peer"
+  },
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26"
+  }
+}
