@@ -41,6 +41,18 @@ e { @media (prefers-reduced-motion: no-preference) { transition: color 1s; } }
     expect(lines).toStrictEqual([1, 2, 7]);
   });
 
+  it('ignores case, and comments after a value', async () => {
+    const { lines } = await lint(
+      'motion-no-preference',
+      `a { TRANSITION: color 1s; }
+b { transition: NONE; animation: none /* why */; }
+@KEYFRAMES spin { to { animation-timing-function: linear; } }
+@MEDIA (Prefers-Reduced-Motion: No-Preference) { d { transition: color 1s; } }`,
+    );
+
+    expect(lines).toStrictEqual([1]);
+  });
+
   it('moves motion into one media query', async () => {
     const { output } = await lint(
       'motion-no-preference',
