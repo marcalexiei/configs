@@ -14,6 +14,7 @@ pnpm run build && pnpm run test
 
 ```shell
 pnpm --filter="@marcalexiei/oxlint-config" run rules:check
+pnpm --filter="@marcalexiei/stylelint-config" run rules:check
 ```
 
 ## Commit rules

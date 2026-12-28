@@ -60,6 +60,9 @@ jobs:
       - name: Ensure proper oxlint config rules
         run: pnpm --filter="@marcalexiei/oxlint-config" run rules:check
 
+      - name: Ensure proper Stylelint config rules
+        run: pnpm --filter="@marcalexiei/stylelint-config" run rules:check
+
   code-checks:
     name: Code checks
 
