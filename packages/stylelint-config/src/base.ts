@@ -119,6 +119,7 @@ const config: Config = {
     'media-feature-name-no-vendor-prefix': true,
     'media-feature-range-notation': 'context',
     'number-max-precision': 4,
+    'order/order': [['custom-properties', 'declarations', 'rules']],
     'order/properties-order': [PROPERTY_GROUPS, { unspecified: 'bottomAlphabetical' }],
     'property-no-vendor-prefix': true,
     'relative-selector-nesting-notation': 'implicit',
@@ -171,7 +172,6 @@ const config: Config = {
     'color-no-hex': null,
 
     // Off: handled by another rule
-    'order/order': null, // no-invalid-position-declaration
     'order/properties-alphabetical-order': null, // order/properties-order
 
     // Off: custom properties read better grouped by purpose

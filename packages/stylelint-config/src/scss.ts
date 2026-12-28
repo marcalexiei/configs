@@ -35,6 +35,16 @@ const config: Config = {
     'value-no-invalid': null,
 
     // Adapted to Sass
+    'order/order': [
+      [
+        'custom-properties',
+        { type: 'at-rule', name: 'extend' },
+        // before the declarations, so a declaration can override the mixin
+        { type: 'at-rule', name: 'include', hasBlock: false },
+        'declarations',
+        'rules',
+      ],
+    ],
     'at-rule-disallowed-list': [['import']],
     'import-notation': 'string',
     'length-zero-no-unit': [
@@ -86,6 +96,14 @@ const config: Config = {
     'scss/block-no-redundant-nesting': true,
     'scss/comment-no-loud': true,
     'scss/declaration-nested-properties': 'never',
+    // not `order/order`: its fix would move the `$i: $i + 1` of a loop
+    'scss/dollar-variable-first-in-block': [
+      true,
+      {
+        ignore: ['comments'],
+        except: ['root', 'at-rule', 'function', 'mixin', 'if-else', 'loops'],
+      },
+    ],
     'scss/dollar-variable-pattern': [
       '^(-?[a-z][a-z0-9]*)(-[a-z0-9]+)*$',
       { message: expectKebabCase('variable name') },
@@ -129,7 +147,6 @@ const config: Config = {
     // Off: both styles are fine
     'scss/at-function-named-arguments': null,
     'scss/at-mixin-named-arguments': null,
-    'scss/dollar-variable-first-in-block': null,
     'scss/double-slash-comment-inline': null,
     'scss/media-feature-value-dollar-variable': null,
     'scss/selector-nest-combinators': null,

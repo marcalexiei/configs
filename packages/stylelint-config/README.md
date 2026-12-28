@@ -59,6 +59,9 @@ export default {
 Properties are grouped by type: position, layout, box model, typography, visual, SVG, motion, interaction.
 `stylelint --fix` sorts them.
 
+A block starts with its custom properties, and nested rules come last. In SCSS, `$variables` come first, and `@extend` and `@include` go before the declarations.
+Moving an `@include` can change which value wins, so check what `--fix` moved.
+
 ## Disable comments
 
 A `stylelint-disable` comment has to name its rules, give a reason, and suppress something:

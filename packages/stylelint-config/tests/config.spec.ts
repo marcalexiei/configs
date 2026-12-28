@@ -38,6 +38,7 @@ describe.each([
     ['font-weight-notation', 'a { font-weight: bold; }'],
     ['selector-max-id', '#a { top: 0; }'],
     ['color-no-invalid-hex', 'a { --b: #ggg; }'],
+    ['order/order', 'a { top: 0; --b: 0; }'],
     ['order/properties-order', 'a { color: inherit; display: block; }'],
     ['no-unknown-custom-media', '@media (--missing) { a { top: 0; } }'],
   ])('reports %s', async (rule, code) => {
@@ -59,6 +60,8 @@ describe('scss only', () => {
   it.each([
     ['at-rule-disallowed-list', "@import 'a';"],
     ['scss/at-use-no-unnamespaced', "@use 'a' as *;"],
+    ['order/order', 'a { top: 0; @include b; }'],
+    ['scss/dollar-variable-first-in-block', 'a { top: 0; $b: 1px; }'],
     ['scss/comment-no-loud', '/* loud */'],
     ['scss/no-unused-private-members', '$-unused: 1px;'],
     ['scss/property-no-unknown', 'a { colr: 1px; }'],
@@ -66,5 +69,19 @@ describe('scss only', () => {
     ['scss/selector-no-union-class-name', '.a { &-b { top: 0; } }'],
   ])('reports %s', async (rule, code) => {
     await expect(getReportedRules(scssConfig, code)).resolves.toContain(rule);
+  });
+
+  it('leaves the variables of a loop in place', async () => {
+    const code = '@while $i < 3 { a { top: 0; } $i: $i + 1; }';
+    const reported = await getReportedRules(scssConfig, code);
+    expect(reported).not.toContain('order/order');
+    expect(reported).not.toContain('scss/dollar-variable-first-in-block');
+  });
+
+  it('keeps `src` next to the family in `@font-face`', async () => {
+    const code = "@font-face { font-family: X; src: url('x.woff2'); font-weight: 700; }";
+    await expect(getReportedRules(scssConfig, code)).resolves.not.toContain(
+      'order/properties-order',
+    );
   });
 });
