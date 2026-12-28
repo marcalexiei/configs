@@ -1,0 +1,7 @@
+# @marcalexiei/stylelint-config
+
+## 1.0.0
+
+### 💥 Breaking changes
+
+- Add a strict Stylelint config for CSS and SCSS ([#189](https://github.com/marcalexiei/configs/pull/189) by [@marcalexiei](https://github.com/marcalexiei))
