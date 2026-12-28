@@ -60,7 +60,7 @@ Properties are grouped by type: position, layout, box model, typography, visual,
 `stylelint --fix` sorts them.
 
 A block starts with its custom properties, and nested rules come last. In SCSS, `$variables` come first, and `@extend` and `@include` go before the declarations.
-Moving an `@include` can change which value wins, so check what `--fix` moved.
+Check what `--fix` moved: moving an `@include` can change which value wins, and a `$variable`, `@if` or `@content` between declarations can end up after the code that needs it ([stylelint-order#200](https://github.com/hudochenkov/stylelint-order/issues/200)).
 
 ## Disable comments
 

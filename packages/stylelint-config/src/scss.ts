@@ -96,7 +96,7 @@ const config: Config = {
     'scss/block-no-redundant-nesting': true,
     'scss/comment-no-loud': true,
     'scss/declaration-nested-properties': 'never',
-    // not `order/order`: its fix would move the `$i: $i + 1` of a loop
+    // not `order/order`: it would also report the `$i: $i + 1` that ends a loop
     'scss/dollar-variable-first-in-block': [
       true,
       {
