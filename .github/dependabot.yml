@@ -5,6 +5,10 @@ updates:
     directory: '/'
     schedule:
       interval: 'monthly'
+    groups:
+      actions:
+        patterns:
+          - '*'
     cooldown:
       default-days: 7
 
@@ -37,6 +41,13 @@ updates:
         patterns:
           - '@changesets/*'
           - 'changesets-*'
+      # last, since a dependency joins the first group it matches; majors get their own PR
+      other:
+        patterns:
+          - '*'
+        update-types:
+          - 'minor'
+          - 'patch'
     cooldown:
       default-days: 7
       # the configs track each oxlint release, as in pnpm-workspace.yaml
