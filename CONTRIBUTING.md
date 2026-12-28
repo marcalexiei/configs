@@ -23,6 +23,4 @@ pnpm --filter="@marcalexiei/stylelint-config" run rules:check
 
 ## Release
 
-1. Merge the `chore: release` pull request: CI stages the new versions on npm.
-2. Approve them on npm.
-3. Run the `Release Tags` workflow: it creates the tags and the GitHub releases.
+<https://marcalexiei.github.io/contribute/release-npm-staged-publishing.html>
