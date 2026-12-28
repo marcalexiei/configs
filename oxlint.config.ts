@@ -1,3 +1,4 @@
+import stylelintPlugin from 'eslint-plugin-stylelint-plugin';
 import { defineConfig } from 'oxlint';
 import type { OxlintConfig } from 'oxlint';
 
@@ -33,6 +34,11 @@ export default defineConfig<OxlintConfig>({
       // one property per line, so the list is long by design
       files: ['packages/stylelint-config/src/_property-groups.ts'],
       rules: { 'max-lines': 'off' },
+    },
+    {
+      files: ['packages/stylelint-config/src/rules/**'],
+      jsPlugins: ['eslint-plugin-stylelint-plugin'],
+      rules: { ...stylelintPlugin.configs.recommended.rules },
     },
     {
       // CLI scripts report through the console

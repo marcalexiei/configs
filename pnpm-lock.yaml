@@ -256,6 +256,9 @@ importers:
       changesets-changelog-github-conventional:
         specifier: 0.2.0
         version: 0.2.0(@changesets/cli@3.2.0)
+      eslint-plugin-stylelint-plugin:
+        specifier: 0.3.0
+        version: 0.3.0(eslint@10.17.0)(oxlint@1.98.0(oxlint-tsgolint@7.1.2000))(stylelint@18.3.0)
       oxfmt:
         specifier: catalog:dev
         version: 0.83.0
@@ -1807,6 +1810,21 @@ packages:
       typescript: '*'
     peerDependenciesMeta:
       eslint:
+        optional: true
+
+  eslint-plugin-stylelint-plugin@0.3.0:
+    resolution: {integrity: sha512-KplDboVh2c2lpwgiAoHNeN3qFcr/A5EeWmPnPI6hXbkqBztOdiovF6TT12ZlPSGdrRvZvYMXhVsJ6gTowTOT4Q==}
+    engines: {node: ^20.19 || ^22.12 || >=24}
+    peerDependencies:
+      eslint: ^9 || ^10
+      oxlint: ^1.59.0
+      stylelint: ^16.8.2 || ^17 || ^18
+    peerDependenciesMeta:
+      eslint:
+        optional: true
+      oxlint:
+        optional: true
+      stylelint:
         optional: true
 
   eslint-plugin-unicorn@81.0.2:
@@ -3598,6 +3616,14 @@ snapshots:
       - '@typescript/native'
       - supports-color
       - tsrs
+
+  eslint-plugin-stylelint-plugin@0.3.0(eslint@10.17.0)(oxlint@1.98.0(oxlint-tsgolint@7.1.2000))(stylelint@18.3.0):
+    dependencies:
+      '@typescript-eslint/types': 8.76.0
+    optionalDependencies:
+      eslint: 10.17.0
+      oxlint: 1.98.0(oxlint-tsgolint@7.1.2000)
+      stylelint: 18.3.0
 
   eslint-plugin-unicorn@81.0.2(eslint@10.17.0)(typescript@6.0.3):
     dependencies:

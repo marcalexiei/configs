@@ -38,7 +38,8 @@ minimumReleaseAgeExclude:
   - 'oxlint-tsgolint'
   - '@oxlint/*'
   - '@oxlint-tsgolint/*'
-  # my own package
+  # my own packages
+  - 'eslint-plugin-stylelint-plugin'
   - 'stylelint-doc-generator'
 
 # Reject a version with weaker publish trust evidence than an earlier one.
