@@ -94,6 +94,9 @@ jobs:
       - name: Lint (changesets)
         run: pnpm run lint:changesets
 
+      - name: Lint (Stylelint rule docs)
+        run: pnpm --filter="@marcalexiei/stylelint-config" run rules:docs:check
+
       - name: Lint
         run: pnpm run lint
 

@@ -369,9 +369,15 @@ importers:
       '@types/node':
         specifier: catalog:dev
         version: 26.6.12
+      postcss:
+        specifier: 8.5.35
+        version: 8.5.35
       stylelint:
         specifier: catalog:dev
         version: 18.3.0
+      stylelint-doc-generator:
+        specifier: 0.1.0
+        version: 0.1.0
 
   tests/alignment:
     devDependencies:
@@ -1709,6 +1715,10 @@ packages:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
     engines: {node: '>=8'}
 
+  diff@9.0.0:
+    resolution: {integrity: sha512-svtcdpS8CgJyqAjEQIXdb3OjhFVVYjzGAPO8WGCmRbrml64SPw/jJD4GoE98aR7r25A0XcgrK3F02yw9R/vhQw==}
+    engines: {node: '>=0.3.1'}
+
   electron-to-chromium@1.5.508:
     resolution: {integrity: sha512-DfBuqAC5g5yYB89ZFtyngJbzHHFyM2+P5llLo8NqgMxPAAtbCrZ5JMOu/Jb9Xc8iiXfymzyrz8j7xfM4Zj4JVA==}
 
@@ -2344,6 +2354,11 @@ packages:
   strip-indent@4.1.1:
     resolution: {integrity: sha512-SlyRoSkdh1dYP0PzclLE7r0M9sgbFKKMFXpFRUMNuKhQSbC6VQIGzq3E0qsfvGJaUFJPGv6Ws1NZ/haTAjfbMA==}
     engines: {node: '>=12'}
+
+  stylelint-doc-generator@0.1.0:
+    resolution: {integrity: sha512-/GzQVS/1oESbCrxtRZCPLS1pVmmEmyrC6h+U92DEJC1keEVXYHXixm347R2bhzHA/ZHD9YEUG8yAJU76kqyeIg==}
+    engines: {node: ^20.19 || ^22.12 || >=24}
+    hasBin: true
 
   stylelint-order@9.0.0:
     resolution: {integrity: sha512-zcDFbwWU6yDpjkhsiZiv3T27nLYqleYZJS/pSe0pdwp3lHLeR8eXFjRUHyr0D/iEVkZ4yFSGoAS3nesPeggzTg==}
@@ -3483,6 +3498,8 @@ snapshots:
 
   detect-libc@2.1.2: {}
 
+  diff@9.0.0: {}
+
   electron-to-chromium@1.5.508: {}
 
   entities@8.1.0: {}
@@ -4081,6 +4098,10 @@ snapshots:
   string-ts@3.0.0: {}
 
   strip-indent@4.1.1: {}
+
+  stylelint-doc-generator@0.1.0:
+    dependencies:
+      diff: 9.0.0
 
   stylelint-order@9.0.0(stylelint@18.3.0):
     dependencies:

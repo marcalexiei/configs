@@ -30,7 +30,9 @@
     "build": "rm -rf dist && tsc -p tsconfig.build.json",
     "typecheck": "tsc",
     "test": "vitest run",
-    "rules:check": "node ./scripts/check-config.ts"
+    "rules:check": "node ./scripts/check-config.ts",
+    "rules:docs": "stylelint-doc-generator",
+    "rules:docs:check": "stylelint-doc-generator --check"
   },
   "dependencies": {
     "postcss-scss": "^4.0.9",
@@ -39,7 +41,9 @@
   },
   "devDependencies": {
     "@types/node": "catalog:dev",
-    "stylelint": "catalog:dev"
+    "postcss": "8.5.35",
+    "stylelint": "catalog:dev",
+    "stylelint-doc-generator": "0.1.0"
   },
   "peerDependencies": {
     "stylelint": "catalog:peer"

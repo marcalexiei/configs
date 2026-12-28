@@ -1,6 +1,6 @@
 # `@marcalexiei/stylelint-config`
 
-A strict Stylelint config for CSS and SCSS. It extends no other config: every rule it turns on is listed in [`src`](./src).
+A strict Stylelint config for CSS and SCSS. It extends no other config: every rule it turns on is listed in [`src`](./src), and it adds [a few of its own](#rules).
 Formatting is left to the formatter: no rule checks spacing or blank lines.
 
 ## Install
@@ -61,6 +61,21 @@ Properties are grouped by type: position, layout, box model, typography, visual,
 
 A block starts with its custom properties, and nested rules come last. In SCSS, `$variables` come first, and `@extend` and `@include` go before the declarations.
 Check what `--fix` moved: moving an `@include` can change which value wins, and a `$variable`, `@if` or `@content` between declarations can end up after the code that needs it ([stylelint-order#200](https://github.com/hudochenkov/stylelint-order/issues/200)).
+
+## Rules
+
+Rules for what Stylelint and `stylelint-scss` can't check:
+
+<!-- begin auto-generated rules list -->
+
+Key: ✅ in the base config, 🔧 can be fixed automatically.
+
+| Rule                                                                     | Description                                                                                       | ✅  | 🔧  |
+| :----------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :-: | :-: |
+| [`motion-no-preference`](./docs/rules/motion-no-preference.md)           | Require transitions and animations to be inside `@media (prefers-reduced-motion: no-preference)`. | ✅  | 🔧  |
+| [`theme-no-missing-property`](./docs/rules/theme-no-missing-property.md) | Disallow custom properties that are set for one `[data-theme]` but not for the others.            | ✅  |     |
+
+<!-- end auto-generated rules list -->
 
 ## Disable comments
 
