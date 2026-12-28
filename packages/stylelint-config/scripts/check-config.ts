@@ -4,6 +4,7 @@ import process from 'node:process';
 import stylelint from 'stylelint';
 import type { Config } from 'stylelint';
 
+import ownPlugins from '../src/_plugin.ts';
 import baseConfig from '../src/base.ts';
 import scssConfig from '../src/scss.ts';
 
@@ -60,6 +61,7 @@ const scssPlugin = require('stylelint-scss') as PluginModule;
 const baseRules = [
   ...Object.keys(stylelint.rules),
   ...orderPlugin.default.map(({ ruleName }) => ruleName),
+  ...(ownPlugins as PluginModule['default']).map(({ ruleName }) => ruleName),
 ];
 const scssRules = [...baseRules, ...scssPlugin.default.map(({ ruleName }) => ruleName)];
 

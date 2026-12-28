@@ -1,6 +1,7 @@
 import type { Config } from 'stylelint';
 
 import { expectKebabCase } from './_expect-kebab-case.ts';
+import plugins from './_plugin.ts';
 import { PROPERTY_GROUPS } from './_property-groups.ts';
 
 const config: Config = {
@@ -9,7 +10,7 @@ const config: Config = {
   reportNeedlessDisables: true,
   reportUnscopedDisables: true,
 
-  plugins: ['stylelint-order'],
+  plugins: ['stylelint-order', ...plugins],
 
   rules: {
     // Problems
@@ -140,6 +141,8 @@ const config: Config = {
     'value-no-vendor-prefix': [true, { ignoreValues: ['box', 'inline-box'] }],
 
     // Limits
+    '@marcalexiei/motion-no-preference': true,
+    '@marcalexiei/theme-no-missing-property': true,
     'declaration-no-important': true,
     'declaration-property-value-disallowed-list': { '/^transition/': [/\ball\b/] },
     'font-weight-notation': 'numeric',

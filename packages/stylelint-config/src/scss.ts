@@ -2,13 +2,14 @@ import postcssScss from 'postcss-scss';
 import type { Config } from 'stylelint';
 
 import { expectKebabCase } from './_expect-kebab-case.ts';
+import plugins from './_plugin.ts';
 import baseConfig from './base.ts';
 
 const config: Config = {
   ...baseConfig,
 
   customSyntax: postcssScss,
-  plugins: ['stylelint-order', 'stylelint-scss'],
+  plugins: ['stylelint-order', 'stylelint-scss', ...plugins],
 
   rules: {
     ...baseConfig.rules,

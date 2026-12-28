@@ -24,13 +24,18 @@ describe.each([
 .card {
   color: var(--text);
   fill: currentcolor;
-  transition: color 300ms;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: color 300ms;
+  }
 }
 `;
     await expect(getReportedRules(config, code)).resolves.toStrictEqual([]);
   });
 
   it.each([
+    ['@marcalexiei/motion-no-preference', 'a { transition: color 300ms; }'],
+    ['@marcalexiei/theme-no-missing-property', "[data-theme='dark'] { --b: 0; }"],
     ['value-type-custom-property-required-list', 'a { color: black; }'],
     ['declaration-property-value-disallowed-list', 'a { transition: all 300ms; }'],
     ['no-unknown-custom-properties', 'a { top: var(--missing); }'],
