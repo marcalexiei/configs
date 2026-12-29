@@ -257,8 +257,8 @@ importers:
         specifier: 0.2.0
         version: 0.2.0(@changesets/cli@3.2.0)
       eslint-plugin-stylelint-plugin:
-        specifier: 0.3.0
-        version: 0.3.0(eslint@10.17.0)(oxlint@1.98.0(oxlint-tsgolint@7.1.2000))(stylelint@18.3.0)
+        specifier: 0.4.0
+        version: 0.4.0(eslint@10.17.0)(oxlint@1.98.0(oxlint-tsgolint@7.1.2000))(stylelint@18.3.0)
       oxfmt:
         specifier: catalog:dev
         version: 0.83.0
@@ -1812,8 +1812,8 @@ packages:
       eslint:
         optional: true
 
-  eslint-plugin-stylelint-plugin@0.3.0:
-    resolution: {integrity: sha512-KplDboVh2c2lpwgiAoHNeN3qFcr/A5EeWmPnPI6hXbkqBztOdiovF6TT12ZlPSGdrRvZvYMXhVsJ6gTowTOT4Q==}
+  eslint-plugin-stylelint-plugin@0.4.0:
+    resolution: {integrity: sha512-yuQjXMuwqxpTRMFu6z20haDrQgfZoTDelnfUdoD39T02Xx7O3OOXL26etQJg+mcNxj6lKSLbT1QDVCTA2QbQXA==}
     engines: {node: ^20.19 || ^22.12 || >=24}
     peerDependencies:
       eslint: ^9 || ^10
@@ -3617,7 +3617,7 @@ snapshots:
       - supports-color
       - tsrs
 
-  eslint-plugin-stylelint-plugin@0.3.0(eslint@10.17.0)(oxlint@1.98.0(oxlint-tsgolint@7.1.2000))(stylelint@18.3.0):
+  eslint-plugin-stylelint-plugin@0.4.0(eslint@10.17.0)(oxlint@1.98.0(oxlint-tsgolint@7.1.2000))(stylelint@18.3.0):
     dependencies:
       '@typescript-eslint/types': 8.76.0
     optionalDependencies:
