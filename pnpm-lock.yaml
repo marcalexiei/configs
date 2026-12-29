@@ -216,8 +216,8 @@ catalogs:
       specifier: 8.76.0
       version: 8.76.0
     '@vitest/eslint-plugin':
-      specifier: 1.6.28
-      version: 1.6.28
+      specifier: 1.6.29
+      version: 1.6.29
     eslint:
       specifier: 10.17.0
       version: 10.17.0
@@ -256,6 +256,9 @@ importers:
       changesets-changelog-github-conventional:
         specifier: 0.2.0
         version: 0.2.0(@changesets/cli@3.2.0)
+      eslint-plugin-stylelint-plugin:
+        specifier: 0.3.0
+        version: 0.3.0(eslint@10.17.0)(oxlint@1.98.0(oxlint-tsgolint@7.1.2000))(stylelint@18.3.0)
       oxfmt:
         specifier: catalog:dev
         version: 0.83.0
@@ -289,7 +292,7 @@ importers:
         version: 8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)
       '@vitest/eslint-plugin':
         specifier: catalog:eslint
-        version: 1.6.28(@typescript-eslint/eslint-plugin@8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1)))
+        version: 1.6.29(@typescript-eslint/eslint-plugin@8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1)))
       eslint:
         specifier: catalog:eslint
         version: 10.17.0
@@ -1527,8 +1530,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@vitest/eslint-plugin@1.6.28':
-    resolution: {integrity: sha512-2QorUqhTIR7gaDkANEBTjuG2SE5MJgFaWElINyq9bIaOEJXycZUliu5xYSzG6QRLunWopYshgcRs2vW2CTRqGA==}
+  '@vitest/eslint-plugin@1.6.29':
+    resolution: {integrity: sha512-nojyFLAi37+aRzr7S4bQwi5fTygSxxf+FrqZukMRk3xaEUf+hBHgjQfqb/2J3nsAa1bXmPe025SyCSHAr7wPaQ==}
     engines: {node: '>=22'}
     peerDependencies:
       '@typescript-eslint/eslint-plugin': '*'
@@ -1807,6 +1810,21 @@ packages:
       typescript: '*'
     peerDependenciesMeta:
       eslint:
+        optional: true
+
+  eslint-plugin-stylelint-plugin@0.3.0:
+    resolution: {integrity: sha512-KplDboVh2c2lpwgiAoHNeN3qFcr/A5EeWmPnPI6hXbkqBztOdiovF6TT12ZlPSGdrRvZvYMXhVsJ6gTowTOT4Q==}
+    engines: {node: ^20.19 || ^22.12 || >=24}
+    peerDependencies:
+      eslint: ^9 || ^10
+      oxlint: ^1.59.0
+      stylelint: ^16.8.2 || ^17 || ^18
+    peerDependenciesMeta:
+      eslint:
+        optional: true
+      oxlint:
+        optional: true
+      stylelint:
         optional: true
 
   eslint-plugin-unicorn@81.0.2:
@@ -3350,7 +3368,7 @@ snapshots:
   '@unrs/resolver-binding-win32-x64-msvc@1.13.0':
     optional: true
 
-  '@vitest/eslint-plugin@1.6.28(@typescript-eslint/eslint-plugin@8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1)))':
+  '@vitest/eslint-plugin@1.6.29(@typescript-eslint/eslint-plugin@8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3))(eslint@10.17.0)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.4(@types/node@26.6.12)(yaml@2.9.1)))':
     dependencies:
       '@typescript-eslint/scope-manager': 8.76.0
       '@typescript-eslint/utils': 8.76.0(eslint@10.17.0)(typescript@6.0.3)
@@ -3598,6 +3616,14 @@ snapshots:
       - '@typescript/native'
       - supports-color
       - tsrs
+
+  eslint-plugin-stylelint-plugin@0.3.0(eslint@10.17.0)(oxlint@1.98.0(oxlint-tsgolint@7.1.2000))(stylelint@18.3.0):
+    dependencies:
+      '@typescript-eslint/types': 8.76.0
+    optionalDependencies:
+      eslint: 10.17.0
+      oxlint: 1.98.0(oxlint-tsgolint@7.1.2000)
+      stylelint: 18.3.0
 
   eslint-plugin-unicorn@81.0.2(eslint@10.17.0)(typescript@6.0.3):
     dependencies:

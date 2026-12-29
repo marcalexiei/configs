@@ -15,7 +15,7 @@ catalogs:
   # typescript-eslint does not support TypeScript 7 yet, so these packages stay on 6
   eslint:
     '@typescript-eslint/eslint-plugin': '8.76.0'
-    '@vitest/eslint-plugin': '1.6.28'
+    '@vitest/eslint-plugin': '1.6.29'
     'eslint': '10.17.0'
     'eslint-import-resolver-typescript': '4.4.6'
     'eslint-plugin-import-x': '4.20.2'
@@ -38,7 +38,8 @@ minimumReleaseAgeExclude:
   - 'oxlint-tsgolint'
   - '@oxlint/*'
   - '@oxlint-tsgolint/*'
-  # my own package
+  # my own packages
+  - 'eslint-plugin-stylelint-plugin'
   - 'stylelint-doc-generator'
 
 # Reject a version with weaker publish trust evidence than an earlier one.

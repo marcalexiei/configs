@@ -13,12 +13,14 @@ const messages = stylelint.utils.ruleMessages(ruleName, {
 const isAtRule = (node: ChildNode | Container): node is AtRule => node.type === 'atrule';
 
 const isMotionMedia = (node: ChildNode | Container): node is AtRule =>
-  isAtRule(node) && node.name === 'media' && node.params.includes(mediaParams);
+  isAtRule(node) &&
+  node.name.toLowerCase() === 'media' &&
+  node.params.toLowerCase().includes(mediaParams);
 
 function isAllowed(declaration: Declaration): boolean {
   let node: Container | undefined = declaration.parent;
   while (node) {
-    if (isMotionMedia(node) || (isAtRule(node) && node.name.endsWith('keyframes'))) {
+    if (isMotionMedia(node) || (isAtRule(node) && node.name.toLowerCase().endsWith('keyframes'))) {
       return true;
     }
     node = node.parent as Container | undefined;
@@ -49,8 +51,8 @@ const rule: Rule<true> = (primary) => (root, result) => {
   if (!stylelint.utils.validateOptions(result, ruleName, { actual: primary, possible: [true] })) {
     return;
   }
-  root.walkDecls(/^(?:transition|animation)(?:-|$)/, (declaration) => {
-    if (declaration.value === 'none' || isAllowed(declaration)) {
+  root.walkDecls(/^(?:transition|animation)(?:-|$)/i, (declaration) => {
+    if (declaration.value.trim().toLowerCase() === 'none' || isAllowed(declaration)) {
       return;
     }
     stylelint.utils.report({
