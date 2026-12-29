@@ -38,7 +38,7 @@ export default defineConfig<OxlintConfig>({
     {
       files: ['packages/stylelint-config/src/rules/**'],
       jsPlugins: ['eslint-plugin-stylelint-plugin'],
-      rules: { ...stylelintPlugin.configs.recommended.rules },
+      rules: stylelintPlugin.configs.recommended.rules,
     },
     {
       // CLI scripts report through the console
