@@ -72,7 +72,9 @@ export const RULES_PLUGIN_IMPORT: Linter.RulesRecord = {
         '**/{rollup,rolldown,vite,vitest,tsdown}.config.*.{js,ts}',
 
         '**/eslint.config.{js,ts}', // eslint config
-        '**/.eslint-doc-generatorrc.{js,ts}', // eslint doc generator config
+        // eslint doc generator config: every name cosmiconfig looks for
+        '**/eslint-doc-generator.config.{js,ts,cjs,mjs}',
+        '**/{.,.config/}eslint-doc-generatorrc.{js,ts,cjs,mjs}',
 
         '**/knip.{js,ts}', // knip
         '**/knip.config.{js,ts}', // knip
