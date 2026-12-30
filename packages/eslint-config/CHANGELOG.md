@@ -1,5 +1,13 @@
 # @marcalexiei/eslint-config
 
+## 9.3.0
+
+### ✨ Features
+
+- **import:** Allow dev dependencies in every JS and TS config file name of `eslint-doc-generator` ([#204](https://github.com/marcalexiei/configs/pull/204) by [@marcalexiei](https://github.com/marcalexiei))
+
+  This adds `eslint-doc-generator.config.*`, `.config/eslint-doc-generatorrc.*`, and the `.cjs` and `.mjs` extensions.
+
 ## 9.2.0
 
 ### ✨ Features
