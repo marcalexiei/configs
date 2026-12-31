@@ -12,6 +12,9 @@ With TypeScript:
 pnpm i --save-dev oxlint oxlint-tsgolint @marcalexiei/oxlint-config
 ```
 
+[`tsrs`](https://github.com/oxc-project/tsrs) 7.1.1 or later works in place of
+`oxlint-tsgolint`. With both installed, oxlint uses `tsrs`.
+
 ## Usage
 
 Each config is a separate entry point, to combine through `extends`.
@@ -51,7 +54,7 @@ export default defineConfig({
 ```
 
 `typescriptConfig` turns on `typeAware`, which runs the rules that need type information and
-needs `oxlint-tsgolint`. The config turns off the `base` rules that have a type aware
+needs `oxlint-tsgolint` or `tsrs`. The config turns off the `base` rules that have a type aware
 counterpart, such as `require-await` or `no-throw-literal`, so without it those checks would
 not run at all.
 

@@ -58,3 +58,4 @@ updates:
       exclude:
         - 'oxlint'
         - 'oxlint-*'
+        - 'tsrs'
