@@ -12,8 +12,8 @@ With TypeScript:
 pnpm i --save-dev oxlint oxlint-tsgolint @marcalexiei/oxlint-config
 ```
 
-[`tsrs`](https://github.com/oxc-project/tsrs) works in place of `oxlint-tsgolint`. With both
-installed, oxlint uses `tsrs`.
+[`tsrs`](https://github.com/oxc-project/tsrs) 7.1.1 or later works in place of
+`oxlint-tsgolint`. With both installed, oxlint uses `tsrs`.
 
 ## Usage
 

@@ -45,10 +45,14 @@
   },
   "peerDependencies": {
     "oxlint": "catalog:peer",
-    "oxlint-tsgolint": "catalog:peer"
+    "oxlint-tsgolint": "catalog:peer",
+    "tsrs": "catalog:peer"
   },
   "peerDependenciesMeta": {
     "oxlint-tsgolint": {
+      "optional": true
+    },
+    "tsrs": {
       "optional": true
     }
   }

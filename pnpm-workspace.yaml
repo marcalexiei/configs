@@ -11,7 +11,7 @@ catalogs:
     'oxlint-tsgolint': '7.1.2000'
     'react': '19.3.1'
     'stylelint': '18.3.0'
-    'tsrs': '7.1.0'
+    'tsrs': '7.1.1'
     'vitest': '5.1.2'
   # typescript-eslint does not support TypeScript 7 yet, so these packages stay on 6
   eslint:
@@ -30,6 +30,7 @@ catalogs:
     'oxlint': '>=1.96.0 <2'
     'oxlint-tsgolint': '>=7.0.2008 <8'
     'stylelint': '^18.0.0'
+    'tsrs': '^7.1.1'
 
 # Deliberately stricter than pnpm's 1440 default (3 days vs 1)
 minimumReleaseAge: 4320
@@ -39,6 +40,8 @@ minimumReleaseAgeExclude:
   - 'oxlint-tsgolint'
   - '@oxlint/*'
   - '@oxlint-tsgolint/*'
+  - 'tsrs'
+  - '@tsrs/*'
   # my own packages
   - 'eslint-plugin-stylelint-plugin'
   - 'stylelint-doc-generator'
