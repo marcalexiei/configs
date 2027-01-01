@@ -1,0 +1,40 @@
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+
+  extends: ['github>marcalexiei/configs:renovate-preset.json5'],
+
+  // Drops the preset's `tests` exclusion: they are workspace packages.
+  ignorePaths: ['**/node_modules/**'],
+
+  packageRules: [
+    { matchManagers: ['github-actions'], groupName: 'actions' },
+
+    // Everything without a group below; each major gets its own PR.
+    { matchManagers: ['npm'], matchUpdateTypes: ['minor', 'patch'], groupName: 'other' },
+    {
+      matchPackageNames: ['@changesets/*', 'changesets-*'],
+      groupName: 'changesets',
+    },
+    { matchPackageNames: ['stylelint', 'stylelint-*'], groupName: 'stylelint' },
+    {
+      matchPackageNames: [
+        'eslint',
+        'eslint-*',
+        '@vitest/eslint-plugin',
+        'typescript-eslint',
+        '@typescript-eslint/*',
+        '@eslint-react/*',
+      ],
+      groupName: 'eslint',
+    },
+    // The configs track each oxlint release, as in `pnpm-workspace.yaml`.
+    {
+      matchPackageNames: ['oxlint', 'oxlint-*'],
+      groupName: 'oxlint',
+      minimumReleaseAge: null,
+    },
+
+    // typescript-eslint does not support TypeScript 7 yet.
+    { matchPackageNames: ['typescript'], matchUpdateTypes: ['major'], enabled: false },
+  ],
+}

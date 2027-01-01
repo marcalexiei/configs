@@ -1,0 +1,107 @@
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+
+  description: 'Shared by my repositories: extend `github>marcalexiei/configs:renovate-preset.json5`.',
+
+  extends: ['config:recommended', ':disableDependencyDashboard', 'helpers:pinGitHubActionDigests'],
+
+  timezone: 'Etc/UTC',
+
+  // A day-wide window: the hosted app only looks every few hours.
+  schedule: ['* * 1 * *'],
+
+  // Not `auto`, which drops the prefixes when it scores the recent history low.
+  semanticCommits: 'enabled',
+
+  // pnpm's own `minimumReleaseAge` guards the install; this one guards the PR.
+  minimumReleaseAge: '7 days',
+
+  prConcurrentLimit: 10,
+  prHourlyLimit: 0,
+
+  // The last matching rule wins, so a repository's own groups override these.
+  packageRules: [
+    // Commit prefixes. Scope defaults to `deps`.
+    { matchPackageNames: ['*'], semanticCommitType: 'build' },
+    {
+      // Catalog entries are not `devDependencies`.
+      matchDepTypes: ['devDependencies', 'pnpm.catalog.default', 'pnpm.catalog.dev'],
+      semanticCommitScope: 'deps-dev',
+    },
+    { matchManagers: ['github-actions'], semanticCommitType: 'ci' },
+
+    // Our own packages: waiting on them guards against nothing.
+    {
+      matchPackageNames: [
+        '@eslint-zod/*',
+        '@marcalexiei/*',
+        'changesets-changelog-github-conventional',
+        'eslint-plugin-stylelint-plugin',
+        'eslint-plugin-zod',
+        'eslint-plugin-zod-*',
+        'stylelint-doc-generator',
+      ],
+      minimumReleaseAge: null,
+    },
+
+    // Groups.
+    {
+      matchManagers: ['github-actions'],
+      matchPackageNames: ['marcalexiei/*'],
+      groupName: 'actions-marcalexiei',
+    },
+    {
+      matchManagers: ['github-actions'],
+      matchPackageNames: ['changesets/*'],
+      groupName: 'actions-changesets',
+    },
+    {
+      matchPackageNames: ['@changesets/*', 'changesets-changelog-github-conventional'],
+      groupName: 'changesets',
+    },
+    {
+      matchPackageNames: [
+        '@types/*',
+        '@typescript/*',
+        '@typescript-eslint/*',
+        'typescript',
+        'typescript-eslint',
+      ],
+      groupName: 'typescript',
+    },
+    { matchPackageNames: ['vitest', '@vitest/*'], groupName: 'vitest' },
+    {
+      matchPackageNames: [
+        '@marcalexiei/eslint-config',
+        'eslint',
+        'eslint-import-resolver-*',
+        'eslint-plugin-*',
+      ],
+      groupName: 'eslint',
+    },
+    {
+      matchPackageNames: ['oxlint', 'oxlint-tsgolint', '@marcalexiei/oxlint-config'],
+      groupName: 'oxlint',
+    },
+    { matchPackageNames: ['oxfmt', '@marcalexiei/oxfmt-config'], groupName: 'oxfmt' },
+    { matchPackageNames: ['prettier', '@marcalexiei/prettier-config'], groupName: 'prettier' },
+    {
+      matchPackageNames: ['stylelint', 'stylelint-*', '@marcalexiei/stylelint-config'],
+      groupName: 'stylelint',
+    },
+    {
+      matchPackageNames: [
+        '@arethetypeswrong/cli',
+        'dedent',
+        'eslint-doc-generator',
+        'knip',
+        'lefthook',
+        'tsdown',
+      ],
+      groupName: 'tooling',
+    },
+
+    // Kept on the major of the Node version in `.nvmrc`.
+    { matchPackageNames: ['@types/node'], matchUpdateTypes: ['major'], enabled: false },
+  ],
+}
