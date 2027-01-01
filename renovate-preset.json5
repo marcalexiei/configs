@@ -16,6 +16,9 @@
   // pnpm's own `minimumReleaseAge` guards the install; this one guards the PR.
   minimumReleaseAge: '7 days',
 
+  // Not `auto`, which can rebase every open PR on each push to `main`.
+  rebaseWhen: 'conflicted',
+
   prConcurrentLimit: 10,
   prHourlyLimit: 0,
 
