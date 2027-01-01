@@ -379,8 +379,8 @@ importers:
         specifier: catalog:dev
         version: 18.3.0
       stylelint-doc-generator:
-        specifier: 0.1.0
-        version: 0.1.0
+        specifier: 0.2.0
+        version: 0.2.0
 
   tests/alignment:
     devDependencies:
@@ -2373,8 +2373,8 @@ packages:
     resolution: {integrity: sha512-SlyRoSkdh1dYP0PzclLE7r0M9sgbFKKMFXpFRUMNuKhQSbC6VQIGzq3E0qsfvGJaUFJPGv6Ws1NZ/haTAjfbMA==}
     engines: {node: '>=12'}
 
-  stylelint-doc-generator@0.1.0:
-    resolution: {integrity: sha512-/GzQVS/1oESbCrxtRZCPLS1pVmmEmyrC6h+U92DEJC1keEVXYHXixm347R2bhzHA/ZHD9YEUG8yAJU76kqyeIg==}
+  stylelint-doc-generator@0.2.0:
+    resolution: {integrity: sha512-OHiVdViGpWG7pD+/mfw8kzgMEW+djY3w2z+mWR8aKZ33jp7lUIh8+F9V9DpXBKSW8rotaYYoZgnfRK5WdSc+/A==}
     engines: {node: ^20.19 || ^22.12 || >=24}
     hasBin: true
 
@@ -4125,7 +4125,7 @@ snapshots:
 
   strip-indent@4.1.1: {}
 
-  stylelint-doc-generator@0.1.0:
+  stylelint-doc-generator@0.2.0:
     dependencies:
       diff: 9.0.0
 
