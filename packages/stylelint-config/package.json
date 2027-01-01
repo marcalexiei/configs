@@ -43,7 +43,7 @@
     "@types/node": "catalog:dev",
     "postcss": "8.5.35",
     "stylelint": "catalog:dev",
-    "stylelint-doc-generator": "0.1.0"
+    "stylelint-doc-generator": "0.2.0"
   },
   "peerDependencies": {
     "stylelint": "catalog:peer"
