@@ -43,7 +43,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@eslint-react/kit": "^5.30.9",
+    "@eslint-react/kit": "^5.30.10",
     "@typescript-eslint/utils": "^8.75.0"
   },
   "devDependencies": {
