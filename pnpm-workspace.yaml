@@ -6,7 +6,7 @@ catalogs:
   dev:
     '@types/node': '26.6.12'
     '@types/react': '19.3.4'
-    'oxfmt': '0.83.0'
+    'oxfmt': '0.84.0'
     'oxlint': '1.98.0'
     'oxlint-tsgolint': '7.1.2000'
     'react': '19.3.1'
