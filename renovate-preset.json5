@@ -92,6 +92,11 @@
       matchPackageNames: ['stylelint', 'stylelint-*', '@marcalexiei/stylelint-config'],
       groupName: 'stylelint',
     },
+    // Tied by peer ranges, so they move together.
+    {
+      matchPackageNames: ['astro', 'astro-*', '@astrojs/*', 'starlight-*'],
+      groupName: 'astro',
+    },
     {
       matchPackageNames: [
         '@arethetypeswrong/cli',
